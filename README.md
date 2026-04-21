@@ -6,11 +6,11 @@ The project focuses on combining programming logic with multimedia elements, par
 
 ---
 **🚀 Features**
-Animated movement of shells to simulate shuffling
-Randomized shell swapping logic
-User interaction to select a shell
-Game result display (correct / incorrect guess)
-Structured program flow for smooth execution
+- Animated movement of shells to simulate shuffling
+- Randomized shell swapping logic
+- User interaction to select a shell
+- Game result display (correct / incorrect guess)
+- Structured program flow for smooth execution
 
 ---
 **🎬How to run**
