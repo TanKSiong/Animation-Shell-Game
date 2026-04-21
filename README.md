@@ -1,3 +1,20 @@
+**📌 Overview**
+
+This project is a C++ multimedia application that implements an Animation Shell Game, a classic guessing game enhanced with basic animation concepts. The system simulates the movement of objects (shells) and challenges the user to track and identify the correct position after a series of animated swaps.
+
+The project focuses on combining programming logic with multimedia elements, particularly animation flow and user interaction within a structured C++ environment.
+
+---
+**🚀 Features**
+Animated movement of shells to simulate shuffling
+Randomized shell swapping logic
+User interaction to select a shell
+Game result display (correct / incorrect guess)
+Structured program flow for smooth execution
+
+---
+**🎬How to run**
+
 **Step 1: Install Dev-C++**
 
 * Download and install Dev-C++ 5.11 with TDM-GCC 4.9.2 from [here](https://sourceforge.net/projects/orwelldevcpp/)
@@ -28,7 +45,7 @@
 * Compile \& Run in Dev-C++.
 * The game will launch in a graphics window.
 
-
+---
 
 **Credits:**
 
