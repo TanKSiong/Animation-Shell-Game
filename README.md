@@ -4,6 +4,10 @@ This project is a C++ multimedia application that implements an Animation Shell 
 
 The project focuses on combining programming logic with multimedia elements, particularly animation flow and user interaction within a structured C++ environment.
 
+<img width="623" height="373" alt="image" src="https://github.com/user-attachments/assets/f2d2383a-e10b-4e92-9616-b3516f8d51bf" />
+
+<img width="645" height="458" alt="image" src="https://github.com/user-attachments/assets/75a55058-d432-4e52-8589-3b1b47a83231" />
+
 ---
 **🚀 Features**
 - Animated movement of shells to simulate shuffling
